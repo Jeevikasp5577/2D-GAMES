@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAGICAL BRIDGE</title>
+  <link rel="stylesheet" href="2D game.css" />
+</head>
+<body>
+  <!-- Responsive Game Container -->
+  <main class="game-container">
+    <!-- Game Title & Basic HUD -->
+    <header class="game-header">
+      <h1 class="game-title">MAGICAL BRIDGE</h1>
+
+      <div class="hud" aria-label="Player status">
+        <div class="hud-item hud-health">
+          <span class="hud-label">Health</span>
+          <div class="hud-bar">
+            <div class="hud-fill" id="healthBar"></div>
+          </div>
+          <span class="hud-value" id="healthValue">100</span>
+        </div>
+
+        <div class="hud-item hud-energy">
+          <span class="hud-label">Energy</span>
+          <div class="hud-bar">
+            <div class="hud-fill" id="energyBar"></div>
+          </div>
+          <span class="hud-value" id="energyValue">100</span>
+        </div>
+
+        <div class="hud-item hud-score">
+          <span class="hud-label">Score</span>
+          <span class="hud-value" id="scoreValue">0</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- HTML5 Canvas for 2D Rendering -->
+    <div class="canvas-wrapper">
+      <canvas id="gameCanvas" width="960" height="540">
+        Your browser does not support the HTML5 canvas element.
+      </canvas>
+    </div>
+  </main>
+
+  <script src="2D game.js"></script>
+</body>
+</html>
